@@ -1,0 +1,9 @@
+outs:
+  - md5: 7d04001420d59cb38634758e76698954
+    size: 141545137
+    hash: md5
+    path: https://pub-e2c96b2fef074ee0809919335319632f.r2.dev/listings-december-2026.csv
+    meta:
+      changed_on: "2026-12-01"
+      contributors:
+        - "jobpoolbot2.0"
